@@ -1,0 +1,41 @@
+# Escalamiento de WindowSHAP con el largo de la serie (D28). Fijado ANTES de calcular explicaciones.
+decision: D28
+fecha: "2026-12-04"
+autoriza: Javiera Arias
+pregunta: >-
+  ¿Cómo crecen el tiempo, la memoria y el número de evaluaciones del modelo que necesita WindowSHAP
+  al pasar de 6.000 a 74.000 muestras, y qué ocurre con la estabilidad y la fidelidad de la estimación
+  cuando el presupuesto de coaliciones no crece con el número de jugadores?
+largos: [6000, 12000, 24000, 48000, 74000]        # primeras N muestras de continuo_final (4–300 s), ya normalizadas (D16)
+modelo: CNN-BiGRU de D18 (modelo_cv/modelo_p{k}.pt); cada sujeto se explica con el modelo del pliegue externo donde fue prueba
+salida_explicada: logit_mdd
+linea_base: ceros                                  # = media de cada canal tras el z-score por sujeto y canal (D16)
+sujetos:
+  semilla_id: "escalamiento_windowshap|sujetos"
+  n_mdd: 2
+  n_hc: 2
+semillas_por_explicacion: 2                        # para medir estabilidad (mismo sujeto, otra muestra de coaliciones)
+escenarios:
+  ventanas_8:                                      # resolución temporal que empeora con N (3 s a 37 s por tramo)
+    n_ventanas: 8                                  # 129 × 8 = 1.032 jugadores en todos los largos
+    presupuesto: shap                              # 2M + 2048 = 4.112 (KernelExplainer de shap, nsamples='auto')
+    sujetos: todos
+  tramo_05s_presupuesto_fijo:                      # misma resolución (0,5 s), presupuesto que no crece
+    largo_tramo: 125                               # 0,5 s → M = 129 · N / 125 jugadores (6.192 a 76.368)
+    presupuesto: 4112
+    sujetos: todos
+  tramo_05s_presupuesto_shap:                      # misma resolución, presupuesto que crece con M
+    largo_tramo: 125
+    presupuesto: shap
+    sujetos: uno_por_grupo                         # 1 MDD + 1 HC (el más costoso)
+factibilidad:                                      # criterio declarado de antemano; si no se cumple, se informa la proyección
+  memoria_max_gb: 3.0                              # matriz principal en float32 (XᵀX si K ≥ M; X si K < M); MacBook M2 Pro, 16 GB
+  horas_max_por_explicacion: 4.0                   # proyección = K × tiempo medido por evaluación del modelo
+lote_elementos: 150000000                          # tamaño de lote = este número / (129 · N), par
+metricas:
+  tiempo: segundos de reloj por explicación (medidos o proyectados, marcados como tales)
+  memoria: bytes de la matriz principal
+  estabilidad: Spearman entre las dos semillas y Jaccard del 10 % de jugadores con mayor |φ|
+  fidelidad_eliminacion: f(x) − f(x sin el 10 % de jugadores con mayor φ) menos el promedio de 20 conjuntos al azar del mismo tamaño
+  fidelidad_aditiva: correlación de Pearson entre Σφ de 20 conjuntos al azar (10 %) y el cambio real de f al eliminarlos
+salida: data/processed/escalamiento_windowshap

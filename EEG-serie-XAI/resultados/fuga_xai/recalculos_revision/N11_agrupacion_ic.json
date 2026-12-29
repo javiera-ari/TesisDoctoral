@@ -1,0 +1,45 @@
+{
+ "A__diagnostico_real": {
+  "proporcion": 0.7456521739130435,
+  "ic95_sujetos": [
+   0.6934782608695652,
+   0.7956521739130434
+  ]
+ },
+ "A__etiqueta_permutada": {
+  "proporcion": 0.47608695652173916,
+  "ic95_sujetos": [
+   0.4108695652173913,
+   0.5434782608695652
+  ]
+ },
+ "A_perm__diagnostico_real": {
+  "proporcion": 0.4608695652173913,
+  "ic95_sujetos": [
+   0.40869565217391307,
+   0.5130434782608696
+  ]
+ },
+ "A_perm__etiqueta_permutada": {
+  "proporcion": 0.6934782608695652,
+  "ic95_sujetos": [
+   0.6347826086956522,
+   0.7521739130434782
+  ]
+ },
+ "A_azar__diagnostico_real": {
+  "proporcion": 0.5130434782608696,
+  "ic95_sujetos": [
+   0.46304347826086956,
+   0.5630434782608695
+  ]
+ },
+ "B__diagnostico_real": {
+  "proporcion": 0.49130434782608695,
+  "ic95_sujetos": [
+   0.4217391304347826,
+   0.558695652173913
+  ]
+ },
+ "referencia_azar": 0.4975845410628019
+}

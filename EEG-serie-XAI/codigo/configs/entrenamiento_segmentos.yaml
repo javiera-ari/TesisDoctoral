@@ -1,0 +1,22 @@
+# Segundo intento de modelo DL (D23): segmentos de 8 s con agregación por sujeto. Fijado ANTES de entrenar.
+decision: D23
+fecha: "2026-11-23"
+autoriza: Javiera Arias
+segmento_s: 8               # 2.000 muestras; 296 s → 37 segmentos sin traslape por sujeto
+configuraciones:
+  - {id: f8_h16, filtros: 8, oculto: 16}
+  - {id: f16_h16, filtros: 16, oculto: 16}
+fijos:
+  kernel: 11
+  pools: [5, 5, 10]         # 2.000 → 8 pasos (≈ 1 por segundo)
+  dropout: 0.5
+  lr: 0.001
+  weight_decay: 0.01
+  lote: 32                  # segmentos por lote
+  max_epocas: 50
+agregacion: media_probabilidades_segmentos   # probabilidad del sujeto = promedio de sus 37 segmentos
+umbral_clase: 0.5
+seleccion:
+  metrica: exactitud_balanceada_por_sujeto_media_validacion_interna
+  desempate: menor_perdida_media_validacion_interna
+salida: data/processed/modelo_cv_segmentos

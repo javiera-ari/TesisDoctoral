@@ -1,0 +1,10 @@
+{
+ "n": 919,
+ "prueba_n": 276,
+ "seed": 123,
+ "demograficas": [
+  "sex",
+  "IQ",
+  "education"
+ ]
+}

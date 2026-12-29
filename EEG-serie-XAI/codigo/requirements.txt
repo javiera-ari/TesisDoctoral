@@ -1,0 +1,15 @@
+# Dependencias directas. El entorno exacto se fija en requirements.lock (lo crea run_all.sh la
+# primera vez y se versiona). Agregar aquí las librerías del proyecto.
+numpy
+pandas
+scikit-learn
+joblib
+pyyaml
+tabulate
+pytest
+scipy
+matplotlib
+mne
+openpyxl
+ipykernel
+torch

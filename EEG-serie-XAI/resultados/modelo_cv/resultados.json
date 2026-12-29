@@ -1,0 +1,388 @@
+{
+ "resumen": {
+  "exactitud_balanceada": 0.41346153846153844,
+  "ic95": [
+   0.28076923076923077,
+   0.5461538461538462
+  ],
+  "h1_se_cumple": false,
+  "n_sujetos": 46,
+  "sensibilidad_mdd": 0.25,
+  "especificidad_hc": 0.5769230769230769,
+  "ensayo": false,
+  "torch": "2.6.0",
+  "dispositivo": "mps",
+  "python": "3.9.6",
+  "minutos": 105.75312873125077
+ },
+ "predicciones": [
+  {
+   "sujeto": "02010004",
+   "pliegue": 0,
+   "y": 1,
+   "prob_mdd": 0.016736408695578575,
+   "config": "f16_h16",
+   "epocas": 96
+  },
+  {
+   "sujeto": "02010005",
+   "pliegue": 0,
+   "y": 1,
+   "prob_mdd": 0.02811623178422451,
+   "config": "f16_h16",
+   "epocas": 96
+  },
+  {
+   "sujeto": "02010010",
+   "pliegue": 0,
+   "y": 1,
+   "prob_mdd": 0.9806565642356873,
+   "config": "f16_h16",
+   "epocas": 96
+  },
+  {
+   "sujeto": "02010026",
+   "pliegue": 0,
+   "y": 1,
+   "prob_mdd": 0.0149001469835639,
+   "config": "f16_h16",
+   "epocas": 96
+  },
+  {
+   "sujeto": "02020008",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.024834517389535904,
+   "config": "f16_h16",
+   "epocas": 96
+  },
+  {
+   "sujeto": "02020015",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.9910537600517273,
+   "config": "f16_h16",
+   "epocas": 96
+  },
+  {
+   "sujeto": "02020023",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.008137619122862816,
+   "config": "f16_h16",
+   "epocas": 96
+  },
+  {
+   "sujeto": "02030004",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.8947510719299316,
+   "config": "f16_h16",
+   "epocas": 96
+  },
+  {
+   "sujeto": "02030009",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.48809048533439636,
+   "config": "f16_h16",
+   "epocas": 96
+  },
+  {
+   "sujeto": "02030019",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.989244818687439,
+   "config": "f16_h16",
+   "epocas": 96
+  },
+  {
+   "sujeto": "02010012",
+   "pliegue": 1,
+   "y": 1,
+   "prob_mdd": 0.4524197280406952,
+   "config": "f32_h16",
+   "epocas": 4
+  },
+  {
+   "sujeto": "02010015",
+   "pliegue": 1,
+   "y": 1,
+   "prob_mdd": 0.44006118178367615,
+   "config": "f32_h16",
+   "epocas": 4
+  },
+  {
+   "sujeto": "02010034",
+   "pliegue": 1,
+   "y": 1,
+   "prob_mdd": 0.5365151762962341,
+   "config": "f32_h16",
+   "epocas": 4
+  },
+  {
+   "sujeto": "02010036",
+   "pliegue": 1,
+   "y": 1,
+   "prob_mdd": 0.5058605670928955,
+   "config": "f32_h16",
+   "epocas": 4
+  },
+  {
+   "sujeto": "02020010",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.5486462712287903,
+   "config": "f32_h16",
+   "epocas": 4
+  },
+  {
+   "sujeto": "02020013",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.43879032135009766,
+   "config": "f32_h16",
+   "epocas": 4
+  },
+  {
+   "sujeto": "02020020",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.575515866279602,
+   "config": "f32_h16",
+   "epocas": 4
+  },
+  {
+   "sujeto": "02030002",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.5438531041145325,
+   "config": "f32_h16",
+   "epocas": 4
+  },
+  {
+   "sujeto": "02030017",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.5399414300918579,
+   "config": "f32_h16",
+   "epocas": 4
+  },
+  {
+   "sujeto": "02010002",
+   "pliegue": 2,
+   "y": 1,
+   "prob_mdd": 0.016523024067282677,
+   "config": "f32_h16",
+   "epocas": 98
+  },
+  {
+   "sujeto": "02010024",
+   "pliegue": 2,
+   "y": 1,
+   "prob_mdd": 0.19723382592201233,
+   "config": "f32_h16",
+   "epocas": 98
+  },
+  {
+   "sujeto": "02010025",
+   "pliegue": 2,
+   "y": 1,
+   "prob_mdd": 0.9379661083221436,
+   "config": "f32_h16",
+   "epocas": 98
+  },
+  {
+   "sujeto": "02010030",
+   "pliegue": 2,
+   "y": 1,
+   "prob_mdd": 0.03418345749378204,
+   "config": "f32_h16",
+   "epocas": 98
+  },
+  {
+   "sujeto": "02020014",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.3782826364040375,
+   "config": "f32_h16",
+   "epocas": 98
+  },
+  {
+   "sujeto": "02020016",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.05805516988039017,
+   "config": "f32_h16",
+   "epocas": 98
+  },
+  {
+   "sujeto": "02020019",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.030177578330039978,
+   "config": "f32_h16",
+   "epocas": 98
+  },
+  {
+   "sujeto": "02020022",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.4196275472640991,
+   "config": "f32_h16",
+   "epocas": 98
+  },
+  {
+   "sujeto": "02030005",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.9916050434112549,
+   "config": "f32_h16",
+   "epocas": 98
+  },
+  {
+   "sujeto": "02010006",
+   "pliegue": 3,
+   "y": 1,
+   "prob_mdd": 0.06541044265031815,
+   "config": "f32_h32",
+   "epocas": 15
+  },
+  {
+   "sujeto": "02010008",
+   "pliegue": 3,
+   "y": 1,
+   "prob_mdd": 0.30078256130218506,
+   "config": "f32_h32",
+   "epocas": 15
+  },
+  {
+   "sujeto": "02010011",
+   "pliegue": 3,
+   "y": 1,
+   "prob_mdd": 0.07946459203958511,
+   "config": "f32_h32",
+   "epocas": 15
+  },
+  {
+   "sujeto": "02010016",
+   "pliegue": 3,
+   "y": 1,
+   "prob_mdd": 0.2075686901807785,
+   "config": "f32_h32",
+   "epocas": 15
+  },
+  {
+   "sujeto": "02020021",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.278537780046463,
+   "config": "f32_h32",
+   "epocas": 15
+  },
+  {
+   "sujeto": "02020025",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.1484600454568863,
+   "config": "f32_h32",
+   "epocas": 15
+  },
+  {
+   "sujeto": "02020026",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.3781828284263611,
+   "config": "f32_h32",
+   "epocas": 15
+  },
+  {
+   "sujeto": "02030014",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.28229692578315735,
+   "config": "f32_h32",
+   "epocas": 15
+  },
+  {
+   "sujeto": "02030020",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.16336704790592194,
+   "config": "f32_h32",
+   "epocas": 15
+  },
+  {
+   "sujeto": "02010013",
+   "pliegue": 4,
+   "y": 1,
+   "prob_mdd": 0.9906733632087708,
+   "config": "f16_h32",
+   "epocas": 66
+  },
+  {
+   "sujeto": "02010018",
+   "pliegue": 4,
+   "y": 1,
+   "prob_mdd": 0.1770593822002411,
+   "config": "f16_h32",
+   "epocas": 66
+  },
+  {
+   "sujeto": "02010021",
+   "pliegue": 4,
+   "y": 1,
+   "prob_mdd": 0.353386253118515,
+   "config": "f16_h32",
+   "epocas": 66
+  },
+  {
+   "sujeto": "02010023",
+   "pliegue": 4,
+   "y": 1,
+   "prob_mdd": 0.008894499391317368,
+   "config": "f16_h32",
+   "epocas": 66
+  },
+  {
+   "sujeto": "02020018",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.012952341698110104,
+   "config": "f16_h32",
+   "epocas": 66
+  },
+  {
+   "sujeto": "02020029",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.11844156682491302,
+   "config": "f16_h32",
+   "epocas": 66
+  },
+  {
+   "sujeto": "02030003",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.9870314002037048,
+   "config": "f16_h32",
+   "epocas": 66
+  },
+  {
+   "sujeto": "02030006",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.9855023622512817,
+   "config": "f16_h32",
+   "epocas": 66
+  },
+  {
+   "sujeto": "02030018",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.9904512166976929,
+   "config": "f16_h32",
+   "epocas": 66
+  }
+ ]
+}

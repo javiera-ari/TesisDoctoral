@@ -1,0 +1,74 @@
+{
+ "A": {
+  "todos_los_pares": {
+   "indice_identidad": 0.0670166938555527,
+   "p": 0.000999000999000999,
+   "indice_identidad_residual": 0.04273487555001892,
+   "p_residual": 0.000999000999000999,
+   "vecino_reconoce_sujeto": 0.23695652173913043,
+   "vecino_mismo_diagnostico_sin_mismo_sujeto": 0.7456521739130435
+  },
+  "mismo_pliegue_B": {
+   "indice_identidad": 0.06299083711289333,
+   "p": 0.000999000999000999,
+   "indice_identidad_residual": 0.03731441040230883,
+   "p_residual": 0.000999000999000999,
+   "vecino_reconoce_sujeto": 0.4673913043478261,
+   "vecino_mismo_diagnostico_sin_mismo_sujeto": 0.6021739130434782
+  }
+ },
+ "A_perm": {
+  "todos_los_pares": {
+   "indice_identidad": 0.09025922022813501,
+   "p": 0.000999000999000999,
+   "indice_identidad_residual": 0.08740721711434951,
+   "p_residual": 0.000999000999000999,
+   "vecino_reconoce_sujeto": 0.1608695652173913,
+   "vecino_mismo_diagnostico_sin_mismo_sujeto": 0.4608695652173913
+  },
+  "mismo_pliegue_B": {
+   "indice_identidad": 0.0810711026371484,
+   "p": 0.000999000999000999,
+   "indice_identidad_residual": 0.07805529681865317,
+   "p_residual": 0.000999000999000999,
+   "vecino_reconoce_sujeto": 0.40869565217391307,
+   "vecino_mismo_diagnostico_sin_mismo_sujeto": 0.41956521739130437
+  }
+ },
+ "A_azar": {
+  "todos_los_pares": {
+   "indice_identidad": -0.0021563358542986966,
+   "p": 0.7212787212787213,
+   "indice_identidad_residual": -0.0030047120252426345,
+   "p_residual": 0.8071928071928072,
+   "vecino_reconoce_sujeto": 0.0891304347826087,
+   "vecino_mismo_diagnostico_sin_mismo_sujeto": 0.5130434782608696
+  },
+  "mismo_pliegue_B": {
+   "indice_identidad": -0.0007812886374034406,
+   "p": 0.5944055944055944,
+   "indice_identidad_residual": -0.0016783906707912805,
+   "p_residual": 0.6863136863136863,
+   "vecino_reconoce_sujeto": 0.21956521739130436,
+   "vecino_mismo_diagnostico_sin_mismo_sujeto": 0.41304347826086957
+  }
+ },
+ "B": {
+  "todos_los_pares": {
+   "indice_identidad": 0.17481552443158685,
+   "p": 0.000999000999000999,
+   "indice_identidad_residual": 0.1418113973410007,
+   "p_residual": 0.000999000999000999,
+   "vecino_reconoce_sujeto": 0.3695652173913043,
+   "vecino_mismo_diagnostico_sin_mismo_sujeto": 0.49130434782608695
+  },
+  "mismo_pliegue_B": {
+   "indice_identidad": 0.06459753627667186,
+   "p": 0.000999000999000999,
+   "indice_identidad_residual": 0.02969784138046533,
+   "p_residual": 0.000999000999000999,
+   "vecino_reconoce_sujeto": 0.41956521739130437,
+   "vecino_mismo_diagnostico_sin_mismo_sujeto": 0.4782608695652174
+  }
+ }
+}

@@ -1,0 +1,10 @@
+datos/
+data/
+*.npy
+*.fif
+resultados/**/*.npz
+resultados/**/*.pt
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store

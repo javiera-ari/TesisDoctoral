@@ -1,0 +1,16 @@
+# Datos y archivos que no se versionan
+datos/
+data/
+Data/
+*.pt
+*.npz
+*.npy
+*.fif
+*.keras
+*.h5
+*.pkl
+mapa_codigos_LOCAL.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store

@@ -1,0 +1,16 @@
+# Tramo de la serie que recibe el modelo. Solo desarrollo; la prueba no se recorta (D9).
+# D13 (2026-11-22): largo común de 300 s desde el inicio del registro.
+d13:
+  largo_s: 300
+  n_muestras: 75000
+  inicio_muestra: 0
+# D14 (2026-11-23): se descarta además la primera ventana de 4 s (transitorio del filtro al inicio).
+final:
+  decision: D14
+  fecha: "2026-11-23"
+  autoriza: Javiera Arias
+  inicio_s: 4
+  fin_s: 300
+  largo_s: 296
+  inicio_muestra: 1000   # 4 s × 250 Hz
+  n_muestras: 74000      # 296 s × 250 Hz

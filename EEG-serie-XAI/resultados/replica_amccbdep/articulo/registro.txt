@@ -1,0 +1,10 @@
+2026-11-24 12:10 [1] (a) pliegue 0 · 45 épocas · exactitud por ventana 0.998 · 18 min
+2026-11-24 12:25 [2] (a) pliegue 1 · 37 épocas · exactitud por ventana 0.998 · 33 min
+2026-11-24 12:34 [3] (a) pliegue 2 · 24 épocas · exactitud por ventana 0.997 · 43 min
+2026-11-24 13:05 [4] (a) pliegue 3 · 77 épocas · exactitud por ventana 0.999 · 74 min
+2026-11-24 13:22 [5] (a) pliegue 4 · 41 épocas · exactitud por ventana 0.998 · 90 min
+2026-11-24 13:43 [6] (a) pliegue 5 · 51 épocas · exactitud por ventana 0.999 · 111 min
+2026-11-24 14:01 [7] (a) pliegue 6 · 45 épocas · exactitud por ventana 0.999 · 130 min
+2026-11-24 14:20 [8] (a) pliegue 7 · 46 épocas · exactitud por ventana 0.999 · 148 min
+2026-11-24 14:31 [9] (a) pliegue 8 · 28 épocas · exactitud por ventana 0.999 · 160 min
+2026-11-24 14:48 [10] (a) pliegue 9 · 42 épocas · exactitud por ventana 0.999 · 177 min

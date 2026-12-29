@@ -1,0 +1,15 @@
+# Sujetos excluidos del conjunto de desarrollo. Ningún archivo se borra (D4); solo se marcan aquí.
+# Los sujetos de prueba (D7, D9) no se evalúan con este criterio.
+decision: D12
+fecha: "2026-11-20"
+autoriza: Javiera Arias
+criterio: >-
+  Tukey sobre el % de ventanas de 4 s con algún canal > 150 uV pico a pico tras la ICA
+  (umbral Q3 + 1,5·RIC = 72,1 %, calculado en los 47 sujetos de desarrollo)
+excluidos:
+  - sujeto: "02010022"
+    grupo: MDD
+    pct_ventanas_marcadas_tras_ica: 92.0
+    ventanas_limpias: 6          # 24 s
+    canales_sobre_umbral_por_ventana_marcada: 31   # mediana
+    componentes_ica_sustraidas: 0

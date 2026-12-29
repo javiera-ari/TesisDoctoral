@@ -1,0 +1,82 @@
+{
+ "exactitud_media": 0.9582289690905605,
+ "exactitud_de": 0.01378204812479812,
+ "exactitud_balanceada_media": 0.9578929183580861,
+ "pliegues": [
+  {
+   "pliegue": 0,
+   "epocas": 2,
+   "exactitud": 0.9681008902077152,
+   "exactitud_balanceada": 0.969201500499943,
+   "n_ventanas": 1348
+  },
+  {
+   "pliegue": 1,
+   "epocas": 2,
+   "exactitud": 0.9554896142433235,
+   "exactitud_balanceada": 0.9586413056904981,
+   "n_ventanas": 1348
+  },
+  {
+   "pliegue": 2,
+   "epocas": 2,
+   "exactitud": 0.9428783382789317,
+   "exactitud_balanceada": 0.9377435334684965,
+   "n_ventanas": 1348
+  },
+  {
+   "pliegue": 3,
+   "epocas": 2,
+   "exactitud": 0.9673590504451038,
+   "exactitud_balanceada": 0.968783619020297,
+   "n_ventanas": 1348
+  },
+  {
+   "pliegue": 4,
+   "epocas": 2,
+   "exactitud": 0.9250741839762612,
+   "exactitud_balanceada": 0.9274206551826073,
+   "n_ventanas": 1348
+  },
+  {
+   "pliegue": 5,
+   "epocas": 2,
+   "exactitud": 0.9688427299703264,
+   "exactitud_balanceada": 0.9667183310518039,
+   "n_ventanas": 1348
+  },
+  {
+   "pliegue": 6,
+   "epocas": 2,
+   "exactitud": 0.9636498516320475,
+   "exactitud_balanceada": 0.964685950834458,
+   "n_ventanas": 1348
+  },
+  {
+   "pliegue": 7,
+   "epocas": 2,
+   "exactitud": 0.9643916913946587,
+   "exactitud_balanceada": 0.9647795472068721,
+   "n_ventanas": 1348
+  },
+  {
+   "pliegue": 8,
+   "epocas": 2,
+   "exactitud": 0.9547141796585004,
+   "exactitud_balanceada": 0.948687148565333,
+   "n_ventanas": 1347
+  },
+  {
+   "pliegue": 9,
+   "epocas": 2,
+   "exactitud": 0.9717891610987379,
+   "exactitud_balanceada": 0.9722675920605548,
+   "n_ventanas": 1347
+  }
+ ],
+ "ensayo": true,
+ "torch": "2.6.0",
+ "dispositivo": "mps",
+ "python": "3.9.6",
+ "minutos": 8.612626353899637
+}

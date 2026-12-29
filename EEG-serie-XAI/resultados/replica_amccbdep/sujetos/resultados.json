@@ -1,0 +1,341 @@
+{
+ "exactitud_balanceada": 0.5211538461538461,
+ "ic95": [
+  0.3884615384615384,
+  0.6596153846153847
+ ],
+ "exactitud": 0.5434782608695652,
+ "p_frente_al_nulo_D22": 0.38461538461538464,
+ "h1_se_cumple": false,
+ "sensibilidad_mdd": 0.35,
+ "especificidad_hc": 0.6923076923076923,
+ "predicciones": [
+  {
+   "sujeto": "02010004",
+   "pliegue": 0,
+   "y": 1,
+   "prob_mdd": 0.1576431542634964,
+   "epocas": 2
+  },
+  {
+   "sujeto": "02010005",
+   "pliegue": 0,
+   "y": 1,
+   "prob_mdd": 0.13829854130744934,
+   "epocas": 2
+  },
+  {
+   "sujeto": "02010010",
+   "pliegue": 0,
+   "y": 1,
+   "prob_mdd": 0.9022125005722046,
+   "epocas": 2
+  },
+  {
+   "sujeto": "02010026",
+   "pliegue": 0,
+   "y": 1,
+   "prob_mdd": 0.1187145933508873,
+   "epocas": 2
+  },
+  {
+   "sujeto": "02020008",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.05478879064321518,
+   "epocas": 2
+  },
+  {
+   "sujeto": "02020015",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.44455409049987793,
+   "epocas": 2
+  },
+  {
+   "sujeto": "02020023",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.0747896283864975,
+   "epocas": 2
+  },
+  {
+   "sujeto": "02030004",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.04284355416893959,
+   "epocas": 2
+  },
+  {
+   "sujeto": "02030009",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.5871707797050476,
+   "epocas": 2
+  },
+  {
+   "sujeto": "02030019",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.8905051946640015,
+   "epocas": 2
+  },
+  {
+   "sujeto": "02010012",
+   "pliegue": 1,
+   "y": 1,
+   "prob_mdd": 0.21115246415138245,
+   "epocas": 3
+  },
+  {
+   "sujeto": "02010015",
+   "pliegue": 1,
+   "y": 1,
+   "prob_mdd": 0.08774200826883316,
+   "epocas": 3
+  },
+  {
+   "sujeto": "02010034",
+   "pliegue": 1,
+   "y": 1,
+   "prob_mdd": 0.41930967569351196,
+   "epocas": 3
+  },
+  {
+   "sujeto": "02010036",
+   "pliegue": 1,
+   "y": 1,
+   "prob_mdd": 0.6443932056427002,
+   "epocas": 3
+  },
+  {
+   "sujeto": "02020010",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.7903777956962585,
+   "epocas": 3
+  },
+  {
+   "sujeto": "02020013",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.09577368199825287,
+   "epocas": 3
+  },
+  {
+   "sujeto": "02020020",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.14570499956607819,
+   "epocas": 3
+  },
+  {
+   "sujeto": "02030002",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.15146392583847046,
+   "epocas": 3
+  },
+  {
+   "sujeto": "02030017",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.3460763096809387,
+   "epocas": 3
+  },
+  {
+   "sujeto": "02010002",
+   "pliegue": 2,
+   "y": 1,
+   "prob_mdd": 0.045923199504613876,
+   "epocas": 1
+  },
+  {
+   "sujeto": "02010024",
+   "pliegue": 2,
+   "y": 1,
+   "prob_mdd": 0.6833910942077637,
+   "epocas": 1
+  },
+  {
+   "sujeto": "02010025",
+   "pliegue": 2,
+   "y": 1,
+   "prob_mdd": 0.4800568222999573,
+   "epocas": 1
+  },
+  {
+   "sujeto": "02010030",
+   "pliegue": 2,
+   "y": 1,
+   "prob_mdd": 0.02272254042327404,
+   "epocas": 1
+  },
+  {
+   "sujeto": "02020014",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.24209100008010864,
+   "epocas": 1
+  },
+  {
+   "sujeto": "02020016",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.08104653656482697,
+   "epocas": 1
+  },
+  {
+   "sujeto": "02020019",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.010598254390060902,
+   "epocas": 1
+  },
+  {
+   "sujeto": "02020022",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.18868328630924225,
+   "epocas": 1
+  },
+  {
+   "sujeto": "02030005",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.6480286717414856,
+   "epocas": 1
+  },
+  {
+   "sujeto": "02010006",
+   "pliegue": 3,
+   "y": 1,
+   "prob_mdd": 2.742640754149761e-05,
+   "epocas": 28
+  },
+  {
+   "sujeto": "02010008",
+   "pliegue": 3,
+   "y": 1,
+   "prob_mdd": 0.9007458090782166,
+   "epocas": 28
+  },
+  {
+   "sujeto": "02010011",
+   "pliegue": 3,
+   "y": 1,
+   "prob_mdd": 0.9959160685539246,
+   "epocas": 28
+  },
+  {
+   "sujeto": "02010016",
+   "pliegue": 3,
+   "y": 1,
+   "prob_mdd": 0.3652779161930084,
+   "epocas": 28
+  },
+  {
+   "sujeto": "02020021",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.05897539481520653,
+   "epocas": 28
+  },
+  {
+   "sujeto": "02020025",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.22633986175060272,
+   "epocas": 28
+  },
+  {
+   "sujeto": "02020026",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.1994299739599228,
+   "epocas": 28
+  },
+  {
+   "sujeto": "02030014",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.8411551117897034,
+   "epocas": 28
+  },
+  {
+   "sujeto": "02030020",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.503930389881134,
+   "epocas": 28
+  },
+  {
+   "sujeto": "02010013",
+   "pliegue": 4,
+   "y": 1,
+   "prob_mdd": 0.8716185688972473,
+   "epocas": 5
+  },
+  {
+   "sujeto": "02010018",
+   "pliegue": 4,
+   "y": 1,
+   "prob_mdd": 0.10106697678565979,
+   "epocas": 5
+  },
+  {
+   "sujeto": "02010021",
+   "pliegue": 4,
+   "y": 1,
+   "prob_mdd": 0.7937808632850647,
+   "epocas": 5
+  },
+  {
+   "sujeto": "02010023",
+   "pliegue": 4,
+   "y": 1,
+   "prob_mdd": 0.23180881142616272,
+   "epocas": 5
+  },
+  {
+   "sujeto": "02020018",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.18654894828796387,
+   "epocas": 5
+  },
+  {
+   "sujeto": "02020029",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.30004096031188965,
+   "epocas": 5
+  },
+  {
+   "sujeto": "02030003",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.9778690338134766,
+   "epocas": 5
+  },
+  {
+   "sujeto": "02030006",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.3794495761394501,
+   "epocas": 5
+  },
+  {
+   "sujeto": "02030018",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.7105126976966858,
+   "epocas": 5
+  }
+ ],
+ "ensayo": false,
+ "torch": "2.6.0",
+ "dispositivo": "mps",
+ "python": "3.9.6",
+ "minutos": 219.8281087478002
+}

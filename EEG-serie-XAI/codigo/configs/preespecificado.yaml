@@ -1,0 +1,9 @@
+# Valores congelados del plan (context/PLAN-EXPERIMENTAL.md §7). Un experimento no puede
+# cambiarlos (test T6), salvo E0, que es la prueba mínima de reproducibilidad.
+# No se editan después de congelar el plan sin registrar una decisión en context/DECISIONES.md.
+plan_version: "0.1"
+alpha: 0.01
+distributions: [normal, laplace]
+estimators: [mean, median]
+sample_sizes: [50, 500, 5000]
+n_replicas: 20

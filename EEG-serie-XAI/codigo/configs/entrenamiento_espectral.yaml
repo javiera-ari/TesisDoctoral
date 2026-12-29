@@ -1,0 +1,20 @@
+# Tercera arquitectura (D24): BiGRU sobre la secuencia espectral. Declarada como ÚLTIMO intento de
+# arquitectura. Fijado ANTES de entrenar.
+decision: D24
+fecha: "2026-11-24"
+autoriza: Javiera Arias
+entrada: secuencia de 74 ventanas de 4 s × 645 log-potencias (5 bandas × 129 canales)   # proyecto.espectral
+configuraciones:
+  - {id: d16_h16, d: 16, oculto: 16}
+  - {id: d32_h16, d: 32, oculto: 16}
+fijos:
+  dropout: 0.5
+  lr: 0.001
+  weight_decay: 0.01
+  lote: 8                   # sujetos por lote
+  max_epocas: 200
+  recorte_entrenamiento: 37 # ventanas consecutivas al azar por sujeto en cada lote de entrenamiento (148 s); evaluación con las 74
+estandarizacion: media y DE por característica, calculadas solo con las ventanas de los sujetos de entrenamiento de cada ajuste
+dispositivo: cpu            # determinista y suficiente para un modelo de ~14–26 mil parámetros
+umbral_clase: 0.5
+salida: data/processed/modelo_cv_espectral

@@ -1,0 +1,14 @@
+# Criterios de evaluación fijados ANTES de entrenar (no se cambian sin registrar una decisión).
+prueba_externa:            # D17: los 6 sujetos de D7 (#16)
+  decision: D17
+  serie: cruda             # .mat original, sin filtro, sin re-referencia, sin interpolación, sin ICA
+  tramo_s: [4, 300]        # mismo tramo que el desarrollo (D13, D14)
+  normalizacion: zscore_sujeto_canal   # D16
+umbral_h1:                 # D19 (P11)
+  decision: D19
+  metrica: exactitud_balanceada_por_sujeto   # sobre las predicciones de la prueba externa de la CV anidada (D15)
+  minimo: 0.65
+  ic: bootstrap_sujetos    # IC 95 % por remuestreo de sujetos, estratificado por grupo
+  n_bootstrap: 10000
+  limite_inferior_ic_mayor_que: 0.5
+  semilla_id: bootstrap_h1

@@ -1,0 +1,40 @@
+{
+ "entrada": {
+  "indice_identidad": 0.3891577513682218,
+  "p_identidad": 0.000999000999000999,
+  "vecino_grupo_sin_mismo_sujeto": 0.44782608695652176
+ },
+ "A": {
+  "spearman_explicacion_vs_entrada": 0.18308800106674794,
+  "pendiente": 0.062395823339410426,
+  "indice_identidad_residual": 0.0427348755500189,
+  "p_identidad_residual": 0.000999000999000999,
+  "nulo_residual_p95": 0.00521120735057633,
+  "vecino_grupo_sin_mismo_sujeto": 0.7456521739130435
+ },
+ "A_perm": {
+  "spearman_explicacion_vs_entrada": 0.017278356714073847,
+  "pendiente": 0.007328655548446029,
+  "indice_identidad_residual": 0.08740721711434954,
+  "p_identidad_residual": 0.000999000999000999,
+  "nulo_residual_p95": 0.002814710667726447,
+  "vecino_grupo_sin_mismo_sujeto": 0.4608695652173913
+ },
+ "A_azar": {
+  "spearman_explicacion_vs_entrada": 0.005799133137184384,
+  "pendiente": 0.0021800315372395352,
+  "indice_identidad_residual": -0.003004712025242634,
+  "p_identidad_residual": 0.7432567432567433,
+  "nulo_residual_p95": 0.005576735831672586,
+  "vecino_grupo_sin_mismo_sujeto": 0.5130434782608696
+ },
+ "B": {
+  "spearman_explicacion_vs_entrada": 0.187238087005117,
+  "pendiente": 0.08480912168535362,
+  "indice_identidad_residual": 0.1418113973410007,
+  "p_identidad_residual": 0.000999000999000999,
+  "nulo_residual_p95": 0.003617986760072351,
+  "vecino_grupo_sin_mismo_sujeto": 0.49130434782608695
+ },
+ "proporcion_mdd": 0.43478260869565216
+}

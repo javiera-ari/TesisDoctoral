@@ -1,0 +1,389 @@
+{
+ "resumen": {
+  "exactitud_balanceada": 0.4115384615384615,
+  "ic95": [
+   0.2730769230769231,
+   0.551923076923077
+  ],
+  "h1_se_cumple": false,
+  "p_frente_al_nulo_D22": 0.8191808191808192,
+  "sensibilidad_mdd": 0.4,
+  "especificidad_hc": 0.4230769230769231,
+  "n_sujetos": 46,
+  "ensayo": false,
+  "torch": "2.6.0",
+  "dispositivo": "mps",
+  "python": "3.9.6",
+  "minutos": 44.23272927999496
+ },
+ "predicciones": [
+  {
+   "sujeto": "02010004",
+   "pliegue": 0,
+   "y": 1,
+   "prob_mdd": 0.4992682933807373,
+   "config": "f8_h16",
+   "epocas": 1
+  },
+  {
+   "sujeto": "02010005",
+   "pliegue": 0,
+   "y": 1,
+   "prob_mdd": 0.43670719861984253,
+   "config": "f8_h16",
+   "epocas": 1
+  },
+  {
+   "sujeto": "02010010",
+   "pliegue": 0,
+   "y": 1,
+   "prob_mdd": 0.5482065081596375,
+   "config": "f8_h16",
+   "epocas": 1
+  },
+  {
+   "sujeto": "02010026",
+   "pliegue": 0,
+   "y": 1,
+   "prob_mdd": 0.5059446096420288,
+   "config": "f8_h16",
+   "epocas": 1
+  },
+  {
+   "sujeto": "02020008",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.4570804834365845,
+   "config": "f8_h16",
+   "epocas": 1
+  },
+  {
+   "sujeto": "02020015",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.4791726768016815,
+   "config": "f8_h16",
+   "epocas": 1
+  },
+  {
+   "sujeto": "02020023",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.4365725517272949,
+   "config": "f8_h16",
+   "epocas": 1
+  },
+  {
+   "sujeto": "02030004",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.4895112216472626,
+   "config": "f8_h16",
+   "epocas": 1
+  },
+  {
+   "sujeto": "02030009",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.519116997718811,
+   "config": "f8_h16",
+   "epocas": 1
+  },
+  {
+   "sujeto": "02030019",
+   "pliegue": 0,
+   "y": 0,
+   "prob_mdd": 0.5678061246871948,
+   "config": "f8_h16",
+   "epocas": 1
+  },
+  {
+   "sujeto": "02010012",
+   "pliegue": 1,
+   "y": 1,
+   "prob_mdd": 0.17822211980819702,
+   "config": "f16_h16",
+   "epocas": 6
+  },
+  {
+   "sujeto": "02010015",
+   "pliegue": 1,
+   "y": 1,
+   "prob_mdd": 0.010277289897203445,
+   "config": "f16_h16",
+   "epocas": 6
+  },
+  {
+   "sujeto": "02010034",
+   "pliegue": 1,
+   "y": 1,
+   "prob_mdd": 0.0237750094383955,
+   "config": "f16_h16",
+   "epocas": 6
+  },
+  {
+   "sujeto": "02010036",
+   "pliegue": 1,
+   "y": 1,
+   "prob_mdd": 0.31765216588974,
+   "config": "f16_h16",
+   "epocas": 6
+  },
+  {
+   "sujeto": "02020010",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.9934558272361755,
+   "config": "f16_h16",
+   "epocas": 6
+  },
+  {
+   "sujeto": "02020013",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.24149785935878754,
+   "config": "f16_h16",
+   "epocas": 6
+  },
+  {
+   "sujeto": "02020020",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.5329495072364807,
+   "config": "f16_h16",
+   "epocas": 6
+  },
+  {
+   "sujeto": "02030002",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.008247234858572483,
+   "config": "f16_h16",
+   "epocas": 6
+  },
+  {
+   "sujeto": "02030017",
+   "pliegue": 1,
+   "y": 0,
+   "prob_mdd": 0.7655812501907349,
+   "config": "f16_h16",
+   "epocas": 6
+  },
+  {
+   "sujeto": "02010002",
+   "pliegue": 2,
+   "y": 1,
+   "prob_mdd": 0.05267371982336044,
+   "config": "f8_h16",
+   "epocas": 8
+  },
+  {
+   "sujeto": "02010024",
+   "pliegue": 2,
+   "y": 1,
+   "prob_mdd": 0.712884783744812,
+   "config": "f8_h16",
+   "epocas": 8
+  },
+  {
+   "sujeto": "02010025",
+   "pliegue": 2,
+   "y": 1,
+   "prob_mdd": 0.9372075796127319,
+   "config": "f8_h16",
+   "epocas": 8
+  },
+  {
+   "sujeto": "02010030",
+   "pliegue": 2,
+   "y": 1,
+   "prob_mdd": 0.978873074054718,
+   "config": "f8_h16",
+   "epocas": 8
+  },
+  {
+   "sujeto": "02020014",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.9919925332069397,
+   "config": "f8_h16",
+   "epocas": 8
+  },
+  {
+   "sujeto": "02020016",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.34983062744140625,
+   "config": "f8_h16",
+   "epocas": 8
+  },
+  {
+   "sujeto": "02020019",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.6136691570281982,
+   "config": "f8_h16",
+   "epocas": 8
+  },
+  {
+   "sujeto": "02020022",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.7007562518119812,
+   "config": "f8_h16",
+   "epocas": 8
+  },
+  {
+   "sujeto": "02030005",
+   "pliegue": 2,
+   "y": 0,
+   "prob_mdd": 0.996444821357727,
+   "config": "f8_h16",
+   "epocas": 8
+  },
+  {
+   "sujeto": "02010006",
+   "pliegue": 3,
+   "y": 1,
+   "prob_mdd": 0.005097950808703899,
+   "config": "f8_h16",
+   "epocas": 43
+  },
+  {
+   "sujeto": "02010008",
+   "pliegue": 3,
+   "y": 1,
+   "prob_mdd": 0.9380072355270386,
+   "config": "f8_h16",
+   "epocas": 43
+  },
+  {
+   "sujeto": "02010011",
+   "pliegue": 3,
+   "y": 1,
+   "prob_mdd": 0.0852014422416687,
+   "config": "f8_h16",
+   "epocas": 43
+  },
+  {
+   "sujeto": "02010016",
+   "pliegue": 3,
+   "y": 1,
+   "prob_mdd": 0.012206029146909714,
+   "config": "f8_h16",
+   "epocas": 43
+  },
+  {
+   "sujeto": "02020021",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.2199321687221527,
+   "config": "f8_h16",
+   "epocas": 43
+  },
+  {
+   "sujeto": "02020025",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.25519752502441406,
+   "config": "f8_h16",
+   "epocas": 43
+  },
+  {
+   "sujeto": "02020026",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.9883192777633667,
+   "config": "f8_h16",
+   "epocas": 43
+  },
+  {
+   "sujeto": "02030014",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.014862451702356339,
+   "config": "f8_h16",
+   "epocas": 43
+  },
+  {
+   "sujeto": "02030020",
+   "pliegue": 3,
+   "y": 0,
+   "prob_mdd": 0.9997526407241821,
+   "config": "f8_h16",
+   "epocas": 43
+  },
+  {
+   "sujeto": "02010013",
+   "pliegue": 4,
+   "y": 1,
+   "prob_mdd": 0.9970235228538513,
+   "config": "f16_h16",
+   "epocas": 14
+  },
+  {
+   "sujeto": "02010018",
+   "pliegue": 4,
+   "y": 1,
+   "prob_mdd": 0.2829611301422119,
+   "config": "f16_h16",
+   "epocas": 14
+  },
+  {
+   "sujeto": "02010021",
+   "pliegue": 4,
+   "y": 1,
+   "prob_mdd": 0.7149157524108887,
+   "config": "f16_h16",
+   "epocas": 14
+  },
+  {
+   "sujeto": "02010023",
+   "pliegue": 4,
+   "y": 1,
+   "prob_mdd": 0.005141237284988165,
+   "config": "f16_h16",
+   "epocas": 14
+  },
+  {
+   "sujeto": "02020018",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.004010616801679134,
+   "config": "f16_h16",
+   "epocas": 14
+  },
+  {
+   "sujeto": "02020029",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.9115537405014038,
+   "config": "f16_h16",
+   "epocas": 14
+  },
+  {
+   "sujeto": "02030003",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.8783397078514099,
+   "config": "f16_h16",
+   "epocas": 14
+  },
+  {
+   "sujeto": "02030006",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.8781735301017761,
+   "config": "f16_h16",
+   "epocas": 14
+  },
+  {
+   "sujeto": "02030018",
+   "pliegue": 4,
+   "y": 0,
+   "prob_mdd": 0.8884389996528625,
+   "config": "f16_h16",
+   "epocas": 14
+  }
+ ]
+}

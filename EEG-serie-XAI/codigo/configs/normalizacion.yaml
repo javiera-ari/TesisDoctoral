@@ -1,0 +1,6 @@
+# Normalización de la entrada del modelo (D16). Implementación: code/src/proyecto/normalizacion.py
+decision: D16
+fecha: "2026-11-23"
+autoriza: Javiera Arias
+metodo: zscore_sujeto_canal   # cada canal de cada sujeto: (x - media) / DE, con estadísticas del propio sujeto
+aplica_a: continuo_final      # 46 sujetos de desarrollo, 129 × 74.000; se aplica al cargar (no se guardan copias)

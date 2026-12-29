@@ -1,0 +1,18 @@
+descripcion: 'Partición de sujetos (#15, D7). Prueba: no se usa en ninguna decisión
+  ni ajuste.'
+semilla_id: particion_prueba
+semilla: 217994470
+criterio: 3 sujetos por grupo, al azar entre los que pasan la verificación de integridad
+prueba:
+  MDD:
+  - '02010019'
+  - '02010028'
+  - '02010033'
+  HC:
+  - '02020027'
+  - '02030007'
+  - '02030021'
+desarrollo:
+  n_MDD: 21
+  n_HC: 26
+excluidos_del_sorteo_por_errores: {}

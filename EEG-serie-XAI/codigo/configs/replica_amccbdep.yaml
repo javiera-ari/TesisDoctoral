@@ -1,0 +1,48 @@
+# Replicación de AMCCBDep (Yan et al., 2025, doi 10.3389/fpsyt.2025.1584474) bajo dos protocolos (D25).
+# Fijado ANTES de entrenar.
+decision: D25
+fecha: "2026-11-24"
+autoriza: Javiera Arias
+electrodos:                 # 16 del artículo → equivalentes aproximados en GSN-HydroCel-129
+  Fp1: E22
+  Fp2: E9
+  F3: E24
+  F4: E124
+  C3: E36
+  C4: E104
+  P3: E52
+  P4: E92
+  O1: E70
+  O2: E83
+  F7: E33
+  F8: E122
+  T3: E45
+  T4: E108
+  T5: E58
+  T6: E96
+ventana_s: 4
+paso_s: 1                   # 75 % de traslape, como el artículo → 293 ventanas por sujeto (4–300 s)
+modelo:                     # informado: núcleos 250/125/62, 4 cabezas; el resto, supuesto (ver amccbdep.py)
+  F1: 8
+  D: 2
+  nucleos: [250, 125, 62]
+  gru: 32
+  dropout: 0.25
+optimizacion:               # informado en el artículo
+  optimizador: adam
+  lr: 0.001
+  lote: 64
+protocolo_articulo:         # (a) como el artículo: 10 pliegues al azar sobre VENTANAS (mezcla sujetos)
+  k: 10
+  max_epocas: 100
+  validacion_parada: 0.2    # 80/20 al azar dentro de cada entrenamiento, como el artículo
+  paciencia: 10             # no informada: supuesto
+  pesos_clase: false        # no informados
+protocolo_sujetos:          # (b) el nuestro: CV anidada por sujeto (D15, D21), probabilidad del sujeto = promedio de sus ventanas
+  max_epocas: 30            # épocas elegidas en el ciclo interno; tope por costo
+  pesos_clase: true
+diferencias_declaradas:
+  - preprocesamiento propio (ICA, D13–D14, D16) en lugar de Autoreject y su normalización
+  - correspondencia de electrodos aproximada
+  - hiperparámetros no informados fijados de antemano
+salida: data/processed/replica_amccbdep

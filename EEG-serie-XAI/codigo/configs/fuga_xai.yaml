@@ -1,0 +1,19 @@
+# Análisis XAI de la fuga (D26). Fijado ANTES de calcular explicaciones.
+decision: D26
+fecha: "2026-11-25"
+autoriza: Javiera Arias
+modelos: [A, A_perm, B, A_azar]    # A_azar: arquitectura de A con pesos al azar (sin entrenar)
+ventanas_por_sujeto: 10            # elegidas al azar entre las ventanas de PRUEBA del pliegue 0 de A
+windowshap:
+  tipo: estacionario
+  n_ventanas: 8                    # 8 tramos de 0,5 s por ventana de 4 s → 16 canales × 8 = 128 jugadores
+  n_coaliciones: 1024              # pares complementarios
+  salida_explicada: logit_mdd
+  linea_base: promedio de 200 ventanas de entrenamiento de A (al azar)
+metricas:
+  similitud: coseno entre vectores de 128 valores de Shapley
+  indice_identidad: similitud media dentro del sujeto − similitud media entre sujetos del mismo grupo
+  indice_grupo: similitud media entre sujetos del mismo grupo − similitud media entre grupos
+  identificacion_vecino: exactitud del vecino más cercano (excluyendo la propia ventana) para reconocer al sujeto (azar 1/46) y al grupo
+  permutaciones: 1000              # nulo del índice de identidad: se permutan las etiquetas de sujeto dentro de cada grupo
+salida: data/processed/fuga_xai

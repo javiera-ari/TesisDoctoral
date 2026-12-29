@@ -1,0 +1,5 @@
+# E0 — reproducibilidad (plan §2): configuración mínima. Dos corridas en procesos distintos
+# deben dar resultados idénticos bit a bit (test T4). Puede apartarse de lo preespecificado.
+experiment_id: E0
+sample_sizes: [50]
+n_replicas: 2

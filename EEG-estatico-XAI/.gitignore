@@ -1,0 +1,6 @@
+datos/
+*.csv
+!resultados/**/*.csv
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

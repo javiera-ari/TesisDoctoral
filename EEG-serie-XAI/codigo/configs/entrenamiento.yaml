@@ -1,0 +1,23 @@
+# Protocolo de entrenamiento y selección (D21). Se fija ANTES de entrenar.
+decision: D21
+fecha: "2026-11-23"
+autoriza: Javiera Arias
+configuraciones:            # se comparan en el ciclo interno de D15
+  - {id: f16_h16, filtros: 16, oculto: 16}
+  - {id: f16_h32, filtros: 16, oculto: 32}
+  - {id: f32_h16, filtros: 32, oculto: 16}
+  - {id: f32_h32, filtros: 32, oculto: 32}
+fijos:
+  kernel: 11
+  pools: [5, 5, 10]         # 74.000 → 296 pasos (≈ 1 por segundo)
+  dropout: 0.5
+  lr: 0.001
+  weight_decay: 0.01        # AdamW
+  lote: 4
+  max_epocas: 100
+umbral_clase: 0.5           # probabilidad de MDD ≥ 0,5 → MDD
+seleccion:
+  metrica: exactitud_balanceada_media_validacion_interna   # promedio de los 4 pliegues internos, por época
+  desempate: menor_perdida_media_validacion_interna
+semilla_id: "entrenamiento|<pliegue>|<config>|<interno o final>"
+salida: data/processed/modelo_cv   # predicciones clínicas: fuera de git

@@ -1,0 +1,25 @@
+2026-11-24 14:58 [1] (b) pliegue 0 · interno 0 · mejor BA val 0.65 · 10 min
+2026-11-24 15:08 [2] (b) pliegue 0 · interno 1 · mejor BA val 0.55 · 20 min
+2026-11-24 15:18 [3] (b) pliegue 0 · interno 2 · mejor BA val 0.57 · 30 min
+2026-11-24 15:28 [4] (b) pliegue 0 · interno 3 · mejor BA val 0.88 · 40 min
+2026-11-24 15:29 [5] (b) pliegue 0 · final 2 épocas · BA prueba externa 0.46 · 41 min
+2026-11-24 15:39 [6] (b) pliegue 1 · interno 0 · mejor BA val 0.67 · 50 min
+2026-11-24 15:49 [7] (b) pliegue 1 · interno 1 · mejor BA val 0.78 · 61 min
+2026-11-24 15:59 [8] (b) pliegue 1 · interno 2 · mejor BA val 0.75 · 71 min
+2026-11-24 16:09 [9] (b) pliegue 1 · interno 3 · mejor BA val 0.68 · 81 min
+2026-11-24 16:11 [10] (b) pliegue 1 · final 3 épocas · BA prueba externa 0.53 · 82 min
+2026-11-24 16:21 [11] (b) pliegue 2 · interno 0 · mejor BA val 0.58 · 92 min
+2026-11-24 16:31 [12] (b) pliegue 2 · interno 1 · mejor BA val 0.47 · 103 min
+2026-11-24 16:42 [13] (b) pliegue 2 · interno 2 · mejor BA val 0.88 · 113 min
+2026-11-24 16:52 [14] (b) pliegue 2 · interno 3 · mejor BA val 0.65 · 123 min
+2026-11-24 16:52 [15] (b) pliegue 2 · final 1 épocas · BA prueba externa 0.53 · 124 min
+2026-11-24 17:02 [16] (b) pliegue 3 · interno 0 · mejor BA val 0.71 · 134 min
+2026-11-24 17:12 [17] (b) pliegue 3 · interno 1 · mejor BA val 0.70 · 144 min
+2026-11-24 17:23 [18] (b) pliegue 3 · interno 2 · mejor BA val 0.55 · 154 min
+2026-11-24 17:33 [19] (b) pliegue 3 · interno 3 · mejor BA val 0.80 · 165 min
+2026-11-24 17:45 [20] (b) pliegue 3 · final 28 épocas · BA prueba externa 0.55 · 177 min
+2026-11-24 17:55 [21] (b) pliegue 4 · interno 0 · mejor BA val 0.54 · 187 min
+2026-11-24 18:05 [22] (b) pliegue 4 · interno 1 · mejor BA val 0.47 · 197 min
+2026-11-24 18:16 [23] (b) pliegue 4 · interno 2 · mejor BA val 0.62 · 207 min
+2026-11-24 18:26 [24] (b) pliegue 4 · interno 3 · mejor BA val 0.57 · 218 min
+2026-11-24 18:28 [25] (b) pliegue 4 · final 5 épocas · BA prueba externa 0.55 · 220 min
